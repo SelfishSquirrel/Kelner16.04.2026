@@ -1,0 +1,61 @@
+﻿<Window x:Class="Kelner.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Kelner"
+        mc:Ignorable="d"
+        Title="Kelner" Height="600" Width="1000" MinHeight="480" MinWidth="800">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="220"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <Border Grid.Column="0" Background="#2C3E50" Padding="12">
+            <StackPanel>
+                <TextBlock Text="KELNER" Foreground="White" FontSize="24" FontWeight="Bold" Margin="0,0,0,20"/>
+
+                <Button x:Name="BtnLogin" Content="Logowanie" Margin="0,6,0,6" Height="40"/>
+                <Button x:Name="BtnRegister" Content="Rejestracja" Margin="0,6,0,6" Height="40"/>
+                <Button x:Name="BtnFloor" Content="Widok sali" Margin="0,6,0,6" Height="40"/>
+                <Button x:Name="BtnOrder" Content="Zamówienie" Margin="0,6,0,6" Height="40"/>
+                <Button x:Name="BtnManager" Content="Panel Managera" Margin="0,6,0,6" Height="40"/>
+
+                <Separator Margin="0,12,0,12"/>
+
+                <TextBlock Text="Informacje" Foreground="#BDC3C7" FontSize="12" Margin="0,6,0,6"/>
+                <TextBlock Text="Użytkownik: (niezalogowany)" Foreground="#ECF0F1" FontSize="12" TextWrapping="Wrap"/>
+            </StackPanel>
+        </Border>
+
+        <Grid Grid.Column="1" Background="#F7F9FB">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+
+            <Border Background="White" Padding="10" BorderBrush="#E0E6EE" BorderThickness="0,0,0,1">
+                <TextBlock Text="Kelner - system zarzadzania restauracja" VerticalAlignment="Center" FontWeight="SemiBold"/>
+            </Border>
+
+            <Border Grid.Row="1" Margin="12" Background="White" CornerRadius="6" Padding="12">
+                <ScrollViewer>
+                    <StackPanel>
+                        <TextBlock Text="Witaj w systemie Kelner" FontSize="20" FontWeight="Bold" Margin="0,0,0,12"/>
+                        <TextBlock Text="Użyj przycisków po lewej, aby przejść do odpowiednich ekranów (Logowanie, Rejestracja, Widok sali, Panel Managera)." TextWrapping="Wrap"/>
+                        
+                        <Border Background="#F5F7FA" Padding="10" Margin="0,12,0,0" CornerRadius="4">
+                            <TextBlock Text="Tu będzie wyświetlana zawartość wybranych widoków." Foreground="#7F8C8D"/>
+                        </Border>
+                    </StackPanel>
+                </ScrollViewer>
+            </Border>
+
+            <Border Grid.Row="2" Background="Transparent" Padding="10">
+                <TextBlock Text="© 2026 Kelner" Foreground="#95A5A6" HorizontalAlignment="Right"/>
+            </Border>
+        </Grid>
+    </Grid>
+</Window>
